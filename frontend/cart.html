@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart - TechSphere</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header (same as index.html) -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <i class="fas fa-laptop-code"></i>
+            <span>TechSphere</span>
+          </div>
+
+          <div class="search-bar">
+            <input type="text" placeholder="Search for products..." />
+            <button><i class="fas fa-search"></i></button>
+          </div>
+
+          <div class="nav-icons">
+            <a href="account.html">
+              <i class="fas fa-user"></i>
+              <span>Account</span>
+            </a>
+            <a href="#">
+              <i class="fas fa-heart"></i>
+              <span>Wishlist</span>
+            </a>
+            <a href="cart.html" class="active">
+              <i class="fas fa-shopping-cart"></i>
+              <span>Cart <span class="cart-count">3</span></span>
+            </a>
+            <a href="admin.html">
+              <i class="fas fa-cog"></i>
+              <span>Admin</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation (same as index.html) -->
+    <nav>
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="#">Smartphones</a></li>
+          <li><a href="#">Laptops</a></li>
+          <li><a href="#">Audio</a></li>
+          <li><a href="#">Tablets</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">TV & Display</a></li>
+          <li><a href="#">Cameras</a></li>
+          <li><a href="#">Sale</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <div class="container">
+        <a href="index.html">Home</a> > <span>Shopping Cart</span>
+      </div>
+    </div>
+
+    <!-- Cart Section -->
+    <section class="shopping-cart">
+      <div class="container">
+        <h1>Shopping Cart</h1>
+
+        <div class="cart-layout">
+          <!-- Cart Items -->
+          <div class="cart-items">
+            <div class="cart-item">
+              <div class="item-image">
+                <img
+                  src="images/products/iphone14-thumb.jpg"
+                  alt="iPhone 14 Pro Max"
+                />
+              </div>
+              <div class="item-details">
+                <h3>iPhone 14 Pro Max</h3>
+                <p>Color: Deep Purple | Storage: 256GB</p>
+                <div class="item-price">$1,099.00</div>
+                <div class="item-availability">In Stock</div>
+              </div>
+              <div class="item-quantity">
+                <div class="quantity-selector">
+                  <button class="quantity-btn">-</button>
+                  <input type="number" value="1" min="1" />
+                  <button class="quantity-btn">+</button>
+                </div>
+              </div>
+              <div class="item-total">$1,099.00</div>
+              <div class="item-actions">
+                <button class="btn-icon"><i class="fas fa-trash"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+
+            <div class="cart-item">
+              <div class="item-image">
+                <img
+                  src="images/products/airpodspro-thumb.jpg"
+                  alt="AirPods Pro"
+                />
+              </div>
+              <div class="item-details">
+                <h3>AirPods Pro (2nd Gen)</h3>
+                <p>Color: White</p>
+                <div class="item-price">$249.00</div>
+                <div class="item-availability">In Stock</div>
+              </div>
+              <div class="item-quantity">
+                <div class="quantity-selector">
+                  <button class="quantity-btn">-</button>
+                  <input type="number" value="1" min="1" />
+                  <button class="quantity-btn">+</button>
+                </div>
+              </div>
+              <div class="item-total">$249.00</div>
+              <div class="item-actions">
+                <button class="btn-icon"><i class="fas fa-trash"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+
+            <div class="cart-item">
+              <div class="item-image">
+                <img
+                  src="images/products/iphonecase-thumb.jpg"
+                  alt="iPhone Leather Case"
+                />
+              </div>
+              <div class="item-details">
+                <h3>iPhone Leather Case</h3>
+                <p>Color: Deep Purple</p>
+                <div class="item-price">$59.00</div>
+                <div class="item-availability">In Stock</div>
+              </div>
+              <div class="item-quantity">
+                <div class="quantity-selector">
+                  <button class="quantity-btn">-</button>
+                  <input type="number" value="1" min="1" />
+                  <button class="quantity-btn">+</button>
+                </div>
+              </div>
+              <div class="item-total">$59.00</div>
+              <div class="item-actions">
+                <button class="btn-icon"><i class="fas fa-trash"></i></button>
+                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cart Summary -->
+          <div class="cart-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-line">
+              <span>Subtotal (3 items)</span>
+              <span>$1,407.00</span>
+            </div>
+            <div class="summary-line">
+              <span>Shipping</span>
+              <span>Free</span>
+            </div>
+            <div class="summary-line">
+              <span>Tax</span>
+              <span>$112.56</span>
+            </div>
+            <div class="summary-line total">
+              <span>Total</span>
+              <span>$1,519.56</span>
+            </div>
+
+            <div class="promo-code">
+              <input type="text" placeholder="Enter promo code" />
+              <button class="btn btn-secondary">Apply</button>
+            </div>
+
+            <button class="btn btn-primary checkout-btn">
+              Proceed to Checkout
+            </button>
+            <a href="products.html" class="continue-shopping"
+              >Continue Shopping</a
+            >
+
+            <div class="security-notice">
+              <i class="fas fa-lock"></i>
+              <span>Your payment information is secure and encrypted</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recently Viewed -->
+        <div class="recently-viewed">
+          <h2>Recently Viewed</h2>
+          <div class="products-grid">
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="images/products/applewatch.jpg"
+                  alt="Apple Watch Ultra"
+                />
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">Apple Watch Ultra</h3>
+                <p class="product-price">$799.00</p>
+                <div class="product-actions">
+                  <button class="btn btn-primary">Add to Cart</button>
+                  <button class="btn"><i class="fas fa-heart"></i></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">
+                <img src="images/products/magsafe.jpg" alt="MagSafe Charger" />
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">MagSafe Charger</h3>
+                <p class="product-price">$39.00</p>
+                <div class="product-actions">
+                  <button class="btn btn-primary">Add to Cart</button>
+                  <button class="btn"><i class="fas fa-heart"></i></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">
+                <img src="images/products/ipadpro.jpg" alt="iPad Pro" />
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">iPad Pro 12.9"</h3>
+                <p class="product-price">$1,099.00</p>
+                <div class="product-actions">
+                  <button class="btn btn-primary">Add to Cart</button>
+                  <button class="btn"><i class="fas fa-heart"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter (same as index.html) -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2>Subscribe to our Newsletter</h2>
+          <p>Get the latest updates on new products and upcoming sales</p>
+          <form>
+            <input type="email" placeholder="Your email address" />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer (same as index.html) -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>TechSphere</h3>
+            <p>
+              Your one-stop shop for all electronics needs. We offer the latest
+              gadgets at competitive prices with fast shipping.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3>Shop</h3>
+            <ul>
+              <li><a href="#">Smartphones</a></li>
+              <li><a href="#">Laptops</a></li>
+              <li><a href="#">Audio Devices</a></li>
+              <li><a href="#">Smart Watches</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contact</h3>
+            <ul>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 123 Tech Street, San
+                Francisco, CA
+              </li>
+              <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+              <li><i class="fas fa-envelope"></i> support@techsphere.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2023 TechSphere. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+  </body>
+</html>

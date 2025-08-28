@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - TechSphere</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Admin Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>TechSphere Admin</span>
+                </div>
+                
+                <div class="search-bar">
+                    <input type="text" placeholder="Search orders, products, customers...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="nav-icons">
+                    <a href="index.html">
+                        <i class="fas fa-store"></i>
+                        <span>Storefront</span>
+                    </a>
+                    <a href="#">
+                        <i class="fas fa-bell"></i>
+                        <span>Alerts</span>
+                    </a>
+                    <a href="#">
+                        <i class="fas fa-user-shield"></i>
+                        <span>Admin</span>
+                    </a>
+                    <a href="#">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Logout</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Navigation -->
+    <nav class="admin-nav">
+        <div class="container">
+            <ul>
+                <li><a href="#dashboard" class="active"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+                <li><a href="#products"><i class="fas fa-box"></i> Products</a></li>
+                <li><a href="#orders"><i class="fas fa-shopping-cart"></i> Orders</a></li>
+                <li><a href="#customers"><i class="fas fa-users"></i> Customers</a></li>
+                <li><a href="#analytics"><i class="fas fa-chart-bar"></i> Analytics</a></li>
+                <li><a href="#settings"><i class="fas fa-cog"></i> Settings</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="dashboard-section">
+            <h2 class="section-title">Admin Dashboard</h2>
+            
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <h3>Total Revenue</h3>
+                        <div class="stat-card-icon bg-primary">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                    </div>
+                    <h3>$24,582</h3>
+                    <p>+12% from last month</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <h3>Orders</h3>
+                        <div class="stat-card-icon bg-success">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <h3>1,258</h3>
+                    <p>+8% from last month</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <h3>Customers</h3>
+                        <div class="stat-card-icon bg-warning">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+                    <h3>12,854</h3>
+                    <p>+5% from last month</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <h3>Products</h3>
+                        <div class="stat-card-icon bg-danger">
+                            <i class="fas fa-box"></i>
+                        </div>
+                    </div>
+                    <h3>258</h3>
+                    <p>12 low in stock</p>
+                </div>
+            </div>
+            
+            <!-- Recent Orders & Top Products -->
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3>Recent Orders</h3>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Date</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#ORD-7582</td>
+                                    <td>John Smith</td>
+                                    <td>Oct 15, 2023</td>
+                                    <td>$1,299.00</td>
+                                    <td><span class="status-badge delivered">Delivered</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-7581</td>
+                                    <td>Emma Johnson</td>
+                                    <td>Oct 15, 2023</td>
+                                    <td>$2,458.00</td>
+                                    <td><span class="status-badge shipped">Shipped</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-7580</td>
+                                    <td>Michael Brown</td>
+                                    <td>Oct 14, 2023</td>
+                                    <td>$349.00</td>
+                                    <td><span class="status-badge processing">Processing</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-7579</td>
+                                    <td>Sarah Williams</td>
+                                    <td>Oct 14, 2023</td>
+                                    <td>$799.00</td>
+                                    <td><span class="status-badge cancelled">Cancelled</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3>Top Selling Products</h3>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="top-products">
+                        <div class="top-product-item">
+                            <div class="product-info">
+                                <div class="product-image-sm">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div>
+                                    <h4>iPhone 14 Pro Max</h4>
+                                    <p>Smartphones</p>
+                                </div>
+                            </div>
+                            <div class="product-stats">
+                                <span class="sales">128 sold</span>
+                                <span class="revenue">$140,672</span>
+                            </div>
+                        </div>
+                        
+                        <div class="top-product-item">
+                            <div class="product-info">
+                                <div class="product-image-sm">
+                                    <i class="fas fa-laptop"></i>
+                                </div>
+                                <div>
+                                    <h4>MacBook Pro 16"</h4>
+                                    <p>Laptops</p>
+                                </div>
+                            </div>
+                            <div class="product-stats">
+                                <span class="sales">86 sold</span>
+                                <span class="revenue">$206,314</span>
+                            </div>
+                        </div>
+                        
+                        <div class="top-product-item">
+                            <div class="product-info">
+                                <div class="product-image-sm">
+                                    <i class="fas fa-headphones"></i>
+                                </div>
+                                <div>
+                                    <h4>Sony WH-1000XM5</h4>
+                                    <p>Audio</p>
+                                </div>
+                            </div>
+                            <div class="product-stats">
+                                <span class="sales">64 sold</span>
+                                <span class="revenue">$22,336</span>
+                            </div>
+                        </div>
+                        
+                        <div class="top-product-item">
+                            <div class="product-info">
+                                <div class="product-image-sm">
+                                    <i class="fas fa-smartwatch"></i>
+                                </div>
+                                <div>
+                                    <h4>Apple Watch Ultra</h4>
+                                    <p>Wearables</p>
+                                </div>
+                            </div>
+                            <div class="product-stats">
+                                <span class="sales">52 sold</span>
+                                <span class="revenue">$41,548</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Products Management Section (initially hidden) -->
+        <section id="products" class="dashboard-section" style="display: none;">
+            <div class="section-header">
+                <h2 class="section-title">Product Management</h2>
+                <button class="btn btn-primary" id="add-product-btn">
+                    <i class="fas fa-plus"></i> Add New Product
+                </button>
+            </div>
+            
+            <!-- Filters and Search -->
+            <div class="filters-bar">
+                <div class="search-filter">
+                    <input type="text" placeholder="Search products...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="filter-group">
+                    <select>
+                        <option value="">All Categories</option>
+                        <option value="smartphones">Smartphones</option>
+                        <option value="laptops">Laptops</option>
+                        <option value="audio">Audio</option>
+                        <option value="tablets">Tablets</option>
+                    </select>
+                    
+                    <select>
+                        <option value="">All Status</option>
+                        <option value="in-stock">In Stock</option>
+                        <option value="low-stock">Low Stock</option>
+                        <option value="out-of-stock">Out of Stock</option>
+                    </select>
+                </div>
+            </div>
+            
+            <!-- Products Table -->
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th><input type="checkbox"></th>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>
+                                <div class="product-info">
+                                    <div class="product-image-sm">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                    <div>
+                                        <h4>iPhone 14 Pro Max</h4>
+                                        <p>SKU: APP-IP14PM-256</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Smartphones</td>
+                            <td>$1,099.00</td>
+                            <td>45</td>
+                            <td><span class="status-badge in-stock">In Stock</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-icon"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>
+                                <div class="product-info">
+                                    <div class="product-image-sm">
+                                        <i class="fas fa-laptop"></i>
+                                    </div>
+                                    <div>
+                                        <h4>MacBook Pro 16"</h4>
+                                        <p>SKU: APP-MBP16-1TB</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Laptops</td>
+                            <td>$2,399.00</td>
+                            <td>12</td>
+                            <td><span class="status-badge in-stock">In Stock</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-icon"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>
+                                <div class="product-info">
+                                    <div class="product-image-sm">
+                                        <i class="fas fa-headphones"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Sony WH-1000XM5</h4>
+                                        <p>SKU: SON-WH1000XM5</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Audio</td>
+                            <td>$349.00</td>
+                            <td>8</td>
+                            <td><span class="status-badge low-stock">Low Stock</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-icon"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>
+                                <div class="product-info">
+                                    <div class="product-image-sm">
+                                        <i class="fas fa-smartwatch"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Apple Watch Ultra</h4>
+                                        <p>SKU: APP-WATCHULTRA</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Wearables</td>
+                            <td>$799.00</td>
+                            <td>0</td>
+                            <td><span class="status-badge out-of-stock">Out of Stock</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-icon"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="btn btn-secondary"><i class="fas fa-chevron-left"></i> Previous</button>
+                <span>Page 1 of 5</span>
+                <button class="btn btn-secondary">Next <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>TechSphere Admin</h3>
+                    <p>Store management dashboard for electronics e-commerce website</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Store Front</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support Center</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>System</h3>
+                    <ul>
+                        <li><i class="fas fa-database"></i> Database: Normal</li>
+                        <li><i class="fas fa-server"></i> Server: Online</li>
+                        <li><i class="fas fa-clock"></i> Uptime: 99.9%</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 TechSphere. All rights reserved. Admin Dashboard v1.0</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

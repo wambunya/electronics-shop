@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>iPhone 14 Pro Max - TechSphere</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header (same as index.html) -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <i class="fas fa-laptop-code"></i>
+            <span>TechSphere</span>
+          </div>
+
+          <div class="search-bar">
+            <input type="text" placeholder="Search for products..." />
+            <button><i class="fas fa-search"></i></button>
+          </div>
+
+          <div class="nav-icons">
+            <a href="account.html">
+              <i class="fas fa-user"></i>
+              <span>Account</span>
+            </a>
+            <a href="#">
+              <i class="fas fa-heart"></i>
+              <span>Wishlist</span>
+            </a>
+            <a href="cart.html">
+              <i class="fas fa-shopping-cart"></i>
+              <span>Cart</span>
+            </a>
+            <a href="admin.html">
+              <i class="fas fa-cog"></i>
+              <span>Admin</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation (same as index.html) -->
+    <nav>
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="#">Smartphones</a></li>
+          <li><a href="#">Laptops</a></li>
+          <li><a href="#">Audio</a></li>
+          <li><a href="#">Tablets</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">TV & Display</a></li>
+          <li><a href="#">Cameras</a></li>
+          <li><a href="#">Sale</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <div class="container">
+        <a href="index.html">Home</a> > <a href="products.html">Products</a> >
+        <a href="#">Smartphones</a> > <span>iPhone 14 Pro Max</span>
+      </div>
+    </div>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+      <div class="container">
+        <div class="product-detail-content">
+          <!-- Product Images -->
+          <div class="product-gallery">
+            <div class="main-image">
+              <img
+                src="images/products/iphone14-detail.jpg"
+                alt="iPhone 14 Pro Max"
+                id="main-product-image"
+              />
+            </div>
+            <div class="thumbnail-images">
+              <div class="thumbnail active">
+                <img
+                  src="images/products/iphone14-1.jpg"
+                  alt="iPhone 14 Pro Max Front"
+                />
+              </div>
+              <div class="thumbnail">
+                <img
+                  src="images/products/iphone14-2.jpg"
+                  alt="iPhone 14 Pro Max Back"
+                />
+              </div>
+              <div class="thumbnail">
+                <img
+                  src="images/products/iphone14-3.jpg"
+                  alt="iPhone 14 Pro Max Side"
+                />
+              </div>
+              <div class="thumbnail">
+                <img
+                  src="images/products/iphone14-4.jpg"
+                  alt="iPhone 14 Pro Max Features"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Info -->
+          <div class="product-info">
+            <h1>iPhone 14 Pro Max</h1>
+            <div class="product-rating">
+              <div class="stars">★★★★★</div>
+              <span class="rating-value">4.9 (128 reviews)</span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">$1,099.00</span>
+              <span class="original-price">$1,199.00</span>
+              <span class="discount">Save $100</span>
+            </div>
+            <div class="product-description">
+              <p>
+                The iPhone 14 Pro Max features the powerful A16 Bionic chip, an
+                advanced camera system for stunning photos and videos, and
+                Dynamic Island for a new way to interact with your iPhone.
+              </p>
+            </div>
+
+            <div class="product-options">
+              <div class="option-group">
+                <label>Color:</label>
+                <div class="color-options">
+                  <div
+                    class="color-option active"
+                    data-color="deep-purple"
+                    style="background-color: #4a154b"
+                  ></div>
+                  <div
+                    class="color-option"
+                    data-color="gold"
+                    style="background-color: #fcdbc1"
+                  ></div>
+                  <div
+                    class="color-option"
+                    data-color="silver"
+                    style="background-color: #f0f0f0"
+                  ></div>
+                  <div
+                    class="color-option"
+                    data-color="space-black"
+                    style="background-color: #2c2c2c"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="option-group">
+                <label>Storage:</label>
+                <div class="storage-options">
+                  <div class="storage-option">128GB</div>
+                  <div class="storage-option active">256GB</div>
+                  <div class="storage-option">512GB</div>
+                  <div class="storage-option">1TB</div>
+                </div>
+              </div>
+
+              <div class="option-group">
+                <label>Quantity:</label>
+                <div class="quantity-selector">
+                  <button class="quantity-btn" id="decrease-qty">-</button>
+                  <input
+                    type="number"
+                    value="1"
+                    min="1"
+                    max="10"
+                    id="product-quantity"
+                  />
+                  <button class="quantity-btn" id="increase-qty">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart">
+                <i class="fas fa-shopping-cart"></i> Add to Cart
+              </button>
+              <button class="btn btn-secondary add-to-wishlist">
+                <i class="fas fa-heart"></i> Add to Wishlist
+              </button>
+            </div>
+
+            <div class="product-meta">
+              <div class="meta-item">
+                <i class="fas fa-truck"></i>
+                <span>Free shipping on orders over $50</span>
+              </div>
+              <div class="meta-item">
+                <i class="fas fa-undo"></i>
+                <span>30-day return policy</span>
+              </div>
+              <div class="meta-item">
+                <i class="fas fa-shield-alt"></i>
+                <span>2-year warranty included</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Tabs -->
+        <div class="product-tabs">
+          <ul class="tabs-nav">
+            <li class="active" data-tab="description">Description</li>
+            <li data-tab="specifications">Specifications</li>
+            <li data-tab="reviews">Reviews (128)</li>
+          </ul>
+
+          <div class="tabs-content">
+            <div class="tab-pane active" id="description">
+              <h3>About the iPhone 14 Pro Max</h3>
+              <p>
+                The iPhone 14 Pro Max pushes the boundaries of what a smartphone
+                can do. Groundbreaking safety capabilities. An innovative 48MP
+                Main camera for mind-blowing detail. And all powered by the
+                ultimate smartphone chip.
+              </p>
+
+              <h4>Key Features</h4>
+              <ul>
+                <li>Dynamic Island - A new way to interact with iPhone</li>
+                <li>48MP Main camera with 4x more resolution</li>
+                <li>Always-On display with ProMotion technology</li>
+                <li>A16 Bionic, the ultimate smartphone chip</li>
+                <li>Crash Detection and Emergency SOS via satellite</li>
+                <li>All-day battery life and powerful charging options</li>
+              </ul>
+            </div>
+
+            <div class="tab-pane" id="specifications">
+              <h3>Technical Specifications</h3>
+              <table class="specs-table">
+                <tr>
+                  <th>Display</th>
+                  <td>6.7-inch Super Retina XDR display with ProMotion</td>
+                </tr>
+                <tr>
+                  <th>Chip</th>
+                  <td>
+                    A16 Bionic chip with 6-core CPU, 5-core GPU, and 16-core
+                    Neural Engine
+                  </td>
+                </tr>
+                <tr>
+                  <th>Camera</th>
+                  <td>
+                    Pro camera system: 48MP Main, 12MP Ultra Wide, and 12MP
+                    Telephoto
+                  </td>
+                </tr>
+                <tr>
+                  <th>Video Recording</th>
+                  <td>
+                    4K video recording at 24 fps, 25 fps, 30 fps, or 60 fps
+                  </td>
+                </tr>
+                <tr>
+                  <th>Front Camera</th>
+                  <td>12MP TrueDepth camera with autofocus</td>
+                </tr>
+                <tr>
+                  <th>Battery</th>
+                  <td>Up to 29 hours video playback</td>
+                </tr>
+                <tr>
+                  <th>Water Resistance</th>
+                  <td>IP68 (maximum depth of 6 meters up to 30 minutes)</td>
+                </tr>
+              </table>
+            </div>
+
+            <div class="tab-pane" id="reviews">
+              <h3>Customer Reviews</h3>
+              <div class="review-summary">
+                <div class="overall-rating">
+                  <div class="rating-score">4.9</div>
+                  <div class="stars">★★★★★</div>
+                  <div class="rating-count">128 reviews</div>
+                </div>
+                <div class="rating-bars">
+                  <div class="rating-bar">
+                    <span class="stars">5★</span>
+                    <div class="bar">
+                      <div class="fill" style="width: 85%"></div>
+                    </div>
+                    <span class="percentage">85%</span>
+                  </div>
+                  <div class="rating-bar">
+                    <span class="stars">4★</span>
+                    <div class="bar">
+                      <div class="fill" style="width: 10%"></div>
+                    </div>
+                    <span class="percentage">10%</span>
+                  </div>
+                  <div class="rating-bar">
+                    <span class="stars">3★</span>
+                    <div class="bar">
+                      <div class="fill" style="width: 3%"></div>
+                    </div>
+                    <span class="percentage">3%</span>
+                  </div>
+                  <div class="rating-bar">
+                    <span class="stars">2★</span>
+                    <div class="bar">
+                      <div class="fill" style="width: 1%"></div>
+                    </div>
+                    <span class="percentage">1%</span>
+                  </div>
+                  <div class="rating-bar">
+                    <span class="stars">1★</span>
+                    <div class="bar">
+                      <div class="fill" style="width: 1%"></div>
+                    </div>
+                    <span class="percentage">1%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="reviews-list">
+                <div class="review">
+                  <div class="review-header">
+                    <div class="reviewer">John D.</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="review-date">October 15, 2023</div>
+                  </div>
+                  <h4>Amazing upgrade from my iPhone 12</h4>
+                  <p>
+                    The camera system is incredible, especially the low-light
+                    performance. Battery life easily lasts me all day with heavy
+                    use. Dynamic Island is surprisingly useful once you get used
+                    to it.
+                  </p>
+                </div>
+
+                <div class="review">
+                  <div class="review-header">
+                    <div class="reviewer">Sarah M.</div>
+                    <div class="stars">★★★★★</div>
+                    <div class="review-date">October 12, 2023</div>
+                  </div>
+                  <h4>Worth every penny</h4>
+                  <p>
+                    I've been an Android user for years but decided to switch to
+                    iPhone. The transition was smooth and I'm loving the
+                    ecosystem. The build quality is exceptional and the software
+                    is buttery smooth.
+                  </p>
+                </div>
+              </div>
+
+              <button class="btn btn-primary">Write a Review</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Related Products -->
+        <div class="related-products">
+          <h2>You Might Also Like</h2>
+          <div class="products-grid">
+            <div class="product-card">
+              <div class="product-image">
+                <img src="images/products/airpodspro.jpg" alt="AirPods Pro" />
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">AirPods Pro (2nd Gen)</h3>
+                <p class="product-price">$249.00</p>
+                <div class="product-actions">
+                  <button class="btn btn-primary">Add to Cart</button>
+                  <button class="btn"><i class="fas fa-heart"></i></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="images/products/applewatch.jpg"
+                  alt="Apple Watch Ultra"
+                />
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">Apple Watch Ultra</h3>
+                <p class="product-price">$799.00</p>
+                <div class="product-actions">
+                  <button class="btn btn-primary">Add to Cart</button>
+                  <button class="btn"><i class="fas fa-heart"></i></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">
+                <img src="images/products/magsafe.jpg" alt="MagSafe Charger" />
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">MagSafe Charger</h3>
+                <p class="product-price">$39.00</p>
+                <div class="product-actions">
+                  <button class="btn btn-primary">Add to Cart</button>
+                  <button class="btn"><i class="fas fa-heart"></i></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="images/products/iphonecase.jpg"
+                  alt="iPhone Leather Case"
+                />
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">iPhone Leather Case</h3>
+                <p class="product-price">$59.00</p>
+                <div class="product-actions">
+                  <button class="btn btn-primary">Add to Cart</button>
+                  <button class="btn"><i class="fas fa-heart"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter (same as index.html) -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2>Subscribe to our Newsletter</h2>
+          <p>Get the latest updates on new products and upcoming sales</p>
+          <form>
+            <input type="email" placeholder="Your email address" />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer (same as index.html) -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>TechSphere</h3>
+            <p>
+              Your one-stop shop for all electronics needs. We offer the latest
+              gadgets at competitive prices with fast shipping.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3>Shop</h3>
+            <ul>
+              <li><a href="#">Smartphones</a></li>
+              <li><a href="#">Laptops</a></li>
+              <li><a href="#">Audio Devices</a></li>
+              <li><a href="#">Smart Watches</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contact</h3>
+            <ul>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 123 Tech Street, San
+                Francisco, CA
+              </li>
+              <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+              <li><i class="fas fa-envelope"></i> support@techsphere.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2023 TechSphere. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+  </body>
+</html>
